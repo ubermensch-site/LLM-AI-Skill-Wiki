@@ -168,6 +168,8 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 149 | [claude-code-frontend-design-toolkit](claude-code-frontend-design-toolkit/) | Design & UI/UX | Curated toolkit of frontend design skills, plugins, MCP servers, theming, motion, design-to-code, browser testing, visual feedback, and deployment references. | [wilwaldon/Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) | Active curated guide with 1.3k+ stars / 150+ forks, 64 entries, 11 sections, and explicit install guidance for official and third-party resources. |
 
 | 150 | [repo-docs-skills](repo-docs-skills/) | Documentation / Knowledge Management | Portable `SKILL.md` workflows that build evidence-backed walkthroughs, code maps, concept modules, references, glossaries, change logs, and sync rules for agent-built repositories. | [YurunChen/repo-docs-skills](https://github.com/YurunChen/repo-docs-skills) | MIT-licensed package from the AI4GC Lab at Zhejiang University with detailed docs, examples, a public validator, and 400+ stars when reviewed. |
+| 151 | [avoid-ai-writing](avoid-ai-writing/) | Writing | Portable writing skill that detects and rewrites common AI-writing patterns, with structure audits, voice profiles, a detector CLI, evaluation corpus, and tests. | [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | MIT-licensed, npm-published, actively maintained, and backed by a substantial detector/test suite with 6k+ stars. |
+| 152 | [motlab](motlab/) | Video / Motion | Code-first video engine and skill collection with frame-accurate review, annotation-driven revision, asset/style skills, and deterministic MP4 rendering. | [staryone/motlab](https://github.com/staryone/motlab) | MIT/Apache-2.0, CI-tested on Ubuntu and Windows, extensively documented, and actively maintained with 500+ stars. |
 
 ## How this wiki is organized
 
@@ -192,7 +194,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit
 - **Creative Direction**: antialgorithm
 - **Graphics / Shaders**: shader-skills
-- **Writing**: no-ai-slop, oh-story-claudecode
+- **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing
 - **Workspace architecture**: icm-architect
 - **Agent personas**: agency-agents
 - **Official standard / spec**: anthropics-skills, microsoft-skills, hve-core
@@ -210,7 +212,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Science / research**: scientific-agent-skills, clawbio, sciagent-skills, nature-paper-skills
 - **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red
 - **Skill infrastructure**: SkillCorpus, vercel-skills-cli, skillmd, skillhone, context-mode, terminal-skills, skillshare, tinte
-- **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director
+- **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
 - **Agent runtime**: forge
 - **Agent harness / orchestration**: openrig, oh-my-agent
