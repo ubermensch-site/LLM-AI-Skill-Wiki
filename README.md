@@ -170,6 +170,9 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 150 | [repo-docs-skills](repo-docs-skills/) | Documentation / Knowledge Management | Portable `SKILL.md` workflows that build evidence-backed walkthroughs, code maps, concept modules, references, glossaries, change logs, and sync rules for agent-built repositories. | [YurunChen/repo-docs-skills](https://github.com/YurunChen/repo-docs-skills) | MIT-licensed package from the AI4GC Lab at Zhejiang University with detailed docs, examples, a public validator, and 400+ stars when reviewed. |
 | 151 | [avoid-ai-writing](avoid-ai-writing/) | Writing | Portable writing skill that detects and rewrites common AI-writing patterns, with structure audits, voice profiles, a detector CLI, evaluation corpus, and tests. | [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | MIT-licensed, npm-published, actively maintained, and backed by a substantial detector/test suite with 6k+ stars. |
 | 152 | [motlab](motlab/) | Video / Motion | Code-first video engine and skill collection with frame-accurate review, annotation-driven revision, asset/style skills, and deterministic MP4 rendering. | [staryone/motlab](https://github.com/staryone/motlab) | MIT/Apache-2.0, CI-tested on Ubuntu and Windows, extensively documented, and actively maintained with 500+ stars. |
+| 153 | [awesome-gamedev-agent-skills](awesome-gamedev-agent-skills/) | Game Development | 79 game-development skills plus an engine-and-task router across 12 engines, with workflows for assets, genres, testing, and publishing. | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 collection with current-engine checks, published evaluations, validator tooling, regression tests, and active maintenance. |
+| 154 | [drawio-skill](drawio-skill/) | Interactive Diagrams | Natural-language, code, infrastructure, schema, and Mermaid inputs to editable draw.io diagrams with synchronization, policy checks, queries, and self-review. | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | MIT-licensed multi-agent skill with substantial CLI tooling, optional MCP server, CI, release documentation, and 11k+ stars / 700+ forks. |
+| 155 | [unslop-anything](unslop-anything/) | Design & UI/UX | Deterministic AI-slop detector and remediation skill for mobile and web apps across 10+ frameworks, with research-backed rules and verification. | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | MIT-licensed, npm-published, CI-tested, dependency-free detector with multi-agent install paths and 600+ stars. |
 
 ## How this wiki is organized
 
@@ -190,8 +193,9 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills
 - **Translation / Documents**: translate-book
 - **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills
+- **Game development**: awesome-gamedev-agent-skills
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
-- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit
+- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit
 - **Creative Direction**: antialgorithm
 - **Graphics / Shaders**: shader-skills
 - **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing
@@ -216,7 +220,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
 - **Agent runtime**: forge
 - **Agent harness / orchestration**: openrig, oh-my-agent
-- **Interactive Diagrams**: archify, visual-explainer
+- **Interactive Diagrams**: archify, visual-explainer, drawio-skill
 - **Agent quality / configuration**: agnix
 - **Agent / Harness tooling**: dsh-hub-cli, bitbucket-cli
 - **Agent framework / runtime**: fast-agent
