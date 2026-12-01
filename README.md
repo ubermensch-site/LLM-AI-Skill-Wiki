@@ -173,6 +173,9 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 153 | [awesome-gamedev-agent-skills](awesome-gamedev-agent-skills/) | Game Development | 79 game-development skills plus an engine-and-task router across 12 engines, with workflows for assets, genres, testing, and publishing. | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 collection with current-engine checks, published evaluations, validator tooling, regression tests, and active maintenance. |
 | 154 | [drawio-skill](drawio-skill/) | Interactive Diagrams | Natural-language, code, infrastructure, schema, and Mermaid inputs to editable draw.io diagrams with synchronization, policy checks, queries, and self-review. | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | MIT-licensed multi-agent skill with substantial CLI tooling, optional MCP server, CI, release documentation, and 11k+ stars / 700+ forks. |
 | 155 | [unslop-anything](unslop-anything/) | Design & UI/UX | Deterministic AI-slop detector and remediation skill for mobile and web apps across 10+ frameworks, with research-backed rules and verification. | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | MIT-licensed, npm-published, CI-tested, dependency-free detector with multi-agent install paths and 600+ stars. |
+| 156 | [career-ops](career-ops/) | Career / Job Search | Open-source AI job-search Agent Skill for job discovery, CV evaluation, tailored applications, interview preparation, and pipeline tracking across major coding-agent CLIs. | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | MIT-licensed, release-backed, test-heavy and actively maintained, with 85k+ stars / 15k+ forks when reviewed. |
+| 157 | [microsoft-apm](microsoft-apm/) | Skill Infrastructure | Microsoft's Agent Package Manager for declaring, locking, reproducing, and governing skills, plugins, instructions, agents, hooks, and MCP servers across major harnesses. | [microsoft/apm](https://github.com/microsoft/apm) | Official Microsoft repository; Apache-2.0, conformance data, security guidance, integration tests, and 4.4k+ stars / 440+ forks when reviewed. |
+| 158 | [opengame](opengame/) | Game Development | Open-source game-production Agent Skill with an entry router, 18 specialized handbooks, MCP tools, playable templates, deterministic validation, headless playtesting, and publishing workflows. | [nexu-io/opengame](https://github.com/nexu-io/opengame) | Apache-2.0, documented provenance, CI and regression tests, active same-day maintenance, and 4.2k+ stars / 660+ forks when reviewed. |
 
 ## How this wiki is organized
 
@@ -190,10 +193,11 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **SEO / GEO**: claude-seo, geo-seo-claude, seo, seo-skills
 - **Marketing**: marketingskills
 - **Product / UX engineering**: product-engineer-skills
+- **Career / Job Search**: career-ops
 - **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills
 - **Translation / Documents**: translate-book
 - **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills
-- **Game development**: awesome-gamedev-agent-skills
+- **Game development**: awesome-gamedev-agent-skills, opengame
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
 - **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit
 - **Creative Direction**: antialgorithm
@@ -215,7 +219,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Curated "awesome" lists**: awesome-claude-skills, awesome-claude-code, awesome-agent-skills, awesome-llm-apps, awesome-copilot, awesome-ai-agent-skills, awesome-ai-plugins
 - **Science / research**: scientific-agent-skills, clawbio, sciagent-skills, nature-paper-skills
 - **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red
-- **Skill infrastructure**: SkillCorpus, vercel-skills-cli, skillmd, skillhone, context-mode, terminal-skills, skillshare, tinte
+- **Skill infrastructure**: SkillCorpus, vercel-skills-cli, skillmd, skillhone, context-mode, terminal-skills, skillshare, tinte, microsoft-apm
 - **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
 - **Agent runtime**: forge
