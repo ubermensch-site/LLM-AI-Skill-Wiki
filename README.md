@@ -177,6 +177,11 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 157 | [microsoft-apm](microsoft-apm/) | Skill Infrastructure | Microsoft's Agent Package Manager for declaring, locking, reproducing, and governing skills, plugins, instructions, agents, hooks, and MCP servers across major harnesses. | [microsoft/apm](https://github.com/microsoft/apm) | Official Microsoft repository; Apache-2.0, conformance data, security guidance, integration tests, and 4.4k+ stars / 440+ forks when reviewed. |
 | 158 | [opengame](opengame/) | Game Development | Open-source game-production Agent Skill with an entry router, 18 specialized handbooks, MCP tools, playable templates, deterministic validation, headless playtesting, and publishing workflows. | [nexu-io/opengame](https://github.com/nexu-io/opengame) | Apache-2.0, documented provenance, CI and regression tests, active same-day maintenance, and 4.2k+ stars / 660+ forks when reviewed. |
 
+| 159 | [ratchet](ratchet/) | Agent Quality / Configuration | Rust CLI that typechecks `CLAUDE.md`, `AGENTS.md`, and `SKILL.md` guidance, then enforces deterministic rules across nine coding-agent harnesses. | [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | MIT-licensed, release-backed, CI-tested, offline by default, with 353 stars / 17 forks when reviewed. |
+| 160 | [amd-skills](amd-skills/) | Official AMD / Agent Skills | AMD's federated catalog of skills for ROCm, HIP, Ryzen AI, LLM serving, profiling, quantization, and GPU kernel workflows. | [amd/skills](https://github.com/amd/skills) | Official AMD repository; MIT-licensed, with catalog federation, CI validation, documented evals, and 524 stars / 48 forks when reviewed. |
+| 161 | [skillland-skills](skillland-skills/) | Skill Infrastructure | Three portable skills that build, validate, and repair `SKILL.md` packages using validator rules grounded in the Agent Skills specification. | [skillland-io/skills](https://github.com/skillland-io/skills) | MIT-licensed with CI, pinned validator execution, score badges, and 162 stars / 4 forks when reviewed. |
+| 162 | [kubai-icons](kubai-icons/) | Design & UI/UX | Agent skill and icon system for drawing consistent animated icons, with measurable self-checks, style packs, and 5,300+ reusable icons. | [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Active release-backed project with tests and headless visual checks, 1.6k+ stars / 70+ forks, and clearly separated licenses for the skill and icon library. |
+
 ## How this wiki is organized
 
 Each skill has its own folder containing a `README.md` with:
@@ -199,7 +204,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills
 - **Game development**: awesome-gamedev-agent-skills, opengame
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
-- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit
+- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons
 - **Creative Direction**: antialgorithm
 - **Graphics / Shaders**: shader-skills
 - **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing
@@ -207,6 +212,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Agent personas**: agency-agents
 - **Official standard / spec**: anthropics-skills, microsoft-skills, hve-core
 - **Official NVIDIA / Agent Skills**: nvidia-skills
+- **Official AMD / Agent Skills**: amd-skills
 - **Official Qt / C++ / QML**: qt-agent-skills
 - **Education / tutoring**: janestreet-agent-skills
 - **Official API / Product Skills**: venice-skills, databricks-agent-skills, adobe-skills, posit-skills, apify-agent-skills, vercel-agent-skills, aws-agent-toolkit-for-aws, mongodb-agent-skills
@@ -219,13 +225,13 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Curated "awesome" lists**: awesome-claude-skills, awesome-claude-code, awesome-agent-skills, awesome-llm-apps, awesome-copilot, awesome-ai-agent-skills, awesome-ai-plugins
 - **Science / research**: scientific-agent-skills, clawbio, sciagent-skills, nature-paper-skills
 - **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red
-- **Skill infrastructure**: SkillCorpus, vercel-skills-cli, skillmd, skillhone, context-mode, terminal-skills, skillshare, tinte, microsoft-apm
+- **Skill infrastructure**: SkillCorpus, skillland-skills, vercel-skills-cli, skillmd, skillhone, context-mode, terminal-skills, skillshare, tinte, microsoft-apm
 - **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
 - **Agent runtime**: forge
 - **Agent harness / orchestration**: openrig, oh-my-agent
 - **Interactive Diagrams**: archify, visual-explainer, drawio-skill
-- **Agent quality / configuration**: agnix
+- **Agent quality / configuration**: agnix, ratchet
 - **Agent / Harness tooling**: dsh-hub-cli, bitbucket-cli
 - **Agent framework / runtime**: fast-agent
 - **Marketplace**: daymade-claude-code-skills, claude-plugins-official, buildwithclaude
