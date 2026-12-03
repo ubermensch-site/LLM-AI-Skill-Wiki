@@ -182,6 +182,10 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 161 | [skillland-skills](skillland-skills/) | Skill Infrastructure | Three portable skills that build, validate, and repair `SKILL.md` packages using validator rules grounded in the Agent Skills specification. | [skillland-io/skills](https://github.com/skillland-io/skills) | MIT-licensed with CI, pinned validator execution, score badges, and 162 stars / 4 forks when reviewed. |
 | 162 | [kubai-icons](kubai-icons/) | Design & UI/UX | Agent skill and icon system for drawing consistent animated icons, with measurable self-checks, style packs, and 5,300+ reusable icons. | [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Active release-backed project with tests and headless visual checks, 1.6k+ stars / 70+ forks, and clearly separated licenses for the skill and icon library. |
 
+| 163 | [vercel-skills-cli](vercel-skills-cli/) | Skill Infrastructure | Official Vercel Labs CLI for discovering, installing, using, locking, syncing, and updating `SKILL.md` packages across 80+ coding agents. | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT-licensed, npm-published, heavily adopted, with lockfile hashing, multi-agent support, tests/docs, and 40k+ stars / 3k+ forks when reviewed. |
+| 164 | [academic-writing-skills](academic-writing-skills/) | Research / Writing | Evidence-locked academic writing and peer-review skills for planning, drafting, revision, manuscript checks, and fail-closed Word Track Changes write-back across multiple agents. | [WenyuChiou/academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills) | MIT-licensed, multilingual and release-backed, with executable `.docx`/`.tex`/`.md` checks, review-only defaults, detailed docs, and 500+ stars / 30+ forks when reviewed. |
+| 165 | [claude-trading-skills](claude-trading-skills/) | Finance / Trading | Claude Skills workflow toolkit for market review, risk management, trade planning, journaling, and continuous improvement, designed to structure decisions rather than outsource them. | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | Open-source, privacy/security-documented workflow with explicit educational boundaries, supporting docs, and 9k+ stars / 1.5k+ forks when reviewed. |
+
 ## How this wiki is organized
 
 Each skill has its own folder containing a `README.md` with:
@@ -194,12 +198,13 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 
 ## Categories at a glance
 
+- **Finance / Trading**: claude-trading-skills
 - **Documentation / Knowledge Management**: repo-docs-skills
 - **SEO / GEO**: claude-seo, geo-seo-claude, seo, seo-skills
 - **Marketing**: marketingskills
 - **Product / UX engineering**: product-engineer-skills
 - **Career / Job Search**: career-ops
-- **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills
+- **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills
 - **Translation / Documents**: translate-book
 - **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills
 - **Game development**: awesome-gamedev-agent-skills, opengame
