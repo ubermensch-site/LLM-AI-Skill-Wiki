@@ -185,6 +185,7 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 163 | [vercel-skills-cli](vercel-skills-cli/) | Skill Infrastructure | Official Vercel Labs CLI for discovering, installing, using, locking, syncing, and updating `SKILL.md` packages across 80+ coding agents. | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT-licensed, npm-published, heavily adopted, with lockfile hashing, multi-agent support, tests/docs, and 40k+ stars / 3k+ forks when reviewed. |
 | 164 | [academic-writing-skills](academic-writing-skills/) | Research / Writing | Evidence-locked academic writing and peer-review skills for planning, drafting, revision, manuscript checks, and fail-closed Word Track Changes write-back across multiple agents. | [WenyuChiou/academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills) | MIT-licensed, multilingual and release-backed, with executable `.docx`/`.tex`/`.md` checks, review-only defaults, detailed docs, and 500+ stars / 30+ forks when reviewed. |
 | 165 | [claude-trading-skills](claude-trading-skills/) | Finance / Trading | Claude Skills workflow toolkit for market review, risk management, trade planning, journaling, and continuous improvement, designed to structure decisions rather than outsource them. | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | Open-source, privacy/security-documented workflow with explicit educational boundaries, supporting docs, and 9k+ stars / 1.5k+ forks when reviewed. |
+| 166 | [google-skills](google-skills/) | Official Google / Agent Skills | Google's official Agent Skills repository for Google Cloud, Gemini, GKE, BigQuery, security, developer tooling, and product plugins across compatible agent harnesses. | [google/skills](https://github.com/google/skills) | Official Google repository; Apache-2.0 licensed, extensively documented, and 25k+ stars / 2.1k+ forks when reviewed. |
 
 ## How this wiki is organized
 
@@ -216,6 +217,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Workspace architecture**: icm-architect
 - **Agent personas**: agency-agents
 - **Official standard / spec**: anthropics-skills, microsoft-skills, hve-core
+- **Official Google / Agent Skills**: google-skills
 - **Official NVIDIA / Agent Skills**: nvidia-skills
 - **Official AMD / Agent Skills**: amd-skills
 - **Official Qt / C++ / QML**: qt-agent-skills
