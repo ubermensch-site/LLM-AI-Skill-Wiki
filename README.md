@@ -186,6 +186,9 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 164 | [academic-writing-skills](academic-writing-skills/) | Research / Writing | Evidence-locked academic writing and peer-review skills for planning, drafting, revision, manuscript checks, and fail-closed Word Track Changes write-back across multiple agents. | [WenyuChiou/academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills) | MIT-licensed, multilingual and release-backed, with executable `.docx`/`.tex`/`.md` checks, review-only defaults, detailed docs, and 500+ stars / 30+ forks when reviewed. |
 | 165 | [claude-trading-skills](claude-trading-skills/) | Finance / Trading | Claude Skills workflow toolkit for market review, risk management, trade planning, journaling, and continuous improvement, designed to structure decisions rather than outsource them. | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | Open-source, privacy/security-documented workflow with explicit educational boundaries, supporting docs, and 9k+ stars / 1.5k+ forks when reviewed. |
 | 166 | [google-skills](google-skills/) | Official Google / Agent Skills | Google's official Agent Skills repository for Google Cloud, Gemini, GKE, BigQuery, security, developer tooling, and product plugins across compatible agent harnesses. | [google/skills](https://github.com/google/skills) | Official Google repository; Apache-2.0 licensed, extensively documented, and 25k+ stars / 2.1k+ forks when reviewed. |
+| 167 | [stitch-skills](stitch-skills/) | Design & UI/UX | Google Labs Code's 16-skill Stitch collection for design generation, design-system extraction, React/React Native builds, Remotion, prompt enhancement, and iterative website workflows. | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Substantive Agent Skills-standard repository with plugin manifests, examples, scripts, LICENSE, CI/security files, and 16k+ stars / 1.9k+ forks; the README notes it is not an officially supported Google product. |
+| 168 | [product-engineering](product-engineering/) | Product / UX Engineering | 38 portable skills for evidence-backed product decisions, agent-assisted building, independent review, testing, release gates, production operations, and shipping to paying users. | [phuryn/product-engineering](https://github.com/phuryn/product-engineering) | MIT-licensed, CI-tested collection grounded in three live products, with detailed walkthroughs and case studies from The Product Compass; 900+ stars / 100+ forks when reviewed. |
+| 169 | [clawscan](clawscan/) | Agent Security | Composable security scanning harness for Agent Skills and OpenClaw plugins, combining scanner adapters, evidence artifacts, judge profiles, benchmarks, Docker isolation, and install-policy checks. | [openclaw/clawscan](https://github.com/openclaw/clawscan) | Official OpenClaw repository; MIT-licensed with CI/release workflows, extensive docs, a Go implementation, Docker sandboxing, and 150+ stars / 25+ forks when reviewed. |
 
 ## How this wiki is organized
 
@@ -203,14 +206,14 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Documentation / Knowledge Management**: repo-docs-skills
 - **SEO / GEO**: claude-seo, geo-seo-claude, seo, seo-skills
 - **Marketing**: marketingskills
-- **Product / UX engineering**: product-engineer-skills
+- **Product / UX engineering**: product-engineer-skills, product-engineering
 - **Career / Job Search**: career-ops
 - **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills
 - **Translation / Documents**: translate-book
 - **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills
 - **Game development**: awesome-gamedev-agent-skills, opengame
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
-- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons
+- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills
 - **Creative Direction**: antialgorithm
 - **Graphics / Shaders**: shader-skills
 - **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing
@@ -245,7 +248,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Multi-domain skills**: claude-skills
 - **Office / Agent tooling**: genoffice, lark-cli-skills
 - **Agent evaluation / quality**: nvidia-skillevaluator, microsoft-waza, skill-up
-- **Agent security**: nvidia-skillspector, hol-guard, cisco-skill-scanner, clawsec, skillhawk
+- **Agent security**: nvidia-skillspector, hol-guard, cisco-skill-scanner, clawsec, skillhawk, clawscan
 - **Skill optimization / training**: SkillOpt, skillhone
 - **.NET development**: dotnet-skills
 - **Power Platform development**: power-platform-skills
