@@ -190,6 +190,12 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 168 | [product-engineering](product-engineering/) | Product / UX Engineering | 38 portable skills for evidence-backed product decisions, agent-assisted building, independent review, testing, release gates, production operations, and shipping to paying users. | [phuryn/product-engineering](https://github.com/phuryn/product-engineering) | MIT-licensed, CI-tested collection grounded in three live products, with detailed walkthroughs and case studies from The Product Compass; 900+ stars / 100+ forks when reviewed. |
 | 169 | [clawscan](clawscan/) | Agent Security | Composable security scanning harness for Agent Skills and OpenClaw plugins, combining scanner adapters, evidence artifacts, judge profiles, benchmarks, Docker isolation, and install-policy checks. | [openclaw/clawscan](https://github.com/openclaw/clawscan) | Official OpenClaw repository; MIT-licensed with CI/release workflows, extensive docs, a Go implementation, Docker sandboxing, and 150+ stars / 25+ forks when reviewed. |
 
+| 170 | [raptor](raptor/) | Cybersecurity | Autonomous security-research framework for source, binary, dependency, web, fuzzing, and crash workflows, with sandboxed analysis and reviewable patches. | [gadievron/raptor](https://github.com/gadievron/raptor) | MIT-licensed project by established security practitioners; CodeQL, corpus calibration, layered sandboxing, documented residual risks, and 4k+ stars when reviewed. |
+| 171 | [cti-expert](cti-expert/) | Cybersecurity | Cross-agent cyber-threat-intelligence and OSINT skill with 120+ commands, 59 techniques, deterministic case workflows, MCP tools, and analyst reporting. | [7onez/cti-expert](https://github.com/7onez/cti-expert) | MIT plus ethical-use addendum; versioned implementation, CI/audit and leak checks, safety hooks, cross-agent registration, and 600+ stars when reviewed. |
+| 172 | [paper-fetch-skill](paper-fetch-skill/) | Research | Fetches papers from DOI, URL, title, or citation into structured agent-ready Markdown with quality receipts, section/image indexes, references, and optional assets. | [Dictation354/paper-fetch-skill](https://github.com/Dictation354/paper-fetch-skill) | Substantive release-backed CLI and `SKILL.md`; 21 documented providers, legal-access boundaries, quality diagnostics, and 250+ stars when reviewed. |
+| 173 | [tons-of-skills-marketplace](tons-of-skills-marketplace/) | Marketplace | Model-agnostic skills marketplace with a harness-free canonical layer, `ccpi` CLI, 428 plugins, and 2,700+ marketplace-visible skills. | [jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) | Provenance-first mirror model, public governance and review standards, explicit harness-support boundaries, and 2.9k+ stars when reviewed. |
+| 174 | [hol-guard-hashgraph](hol-guard-hashgraph/) | Agent Security | Local-first protection for agent commands, files, packages, MCP calls, plugins, and skills, plus a static `plugin-scanner` for CI security gates. | [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) | Apache-2.0, OpenSSF Scorecard, support matrix, approval receipts, SARIF output, tests, and 1.1k+ stars / 300+ forks when reviewed. |
+
 ## How this wiki is organized
 
 Each skill has its own folder containing a `README.md` with:
@@ -208,7 +214,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Marketing**: marketingskills
 - **Product / UX engineering**: product-engineer-skills, product-engineering
 - **Career / Job Search**: career-ops
-- **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills
+- **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills, paper-fetch-skill
 - **Translation / Documents**: translate-book
 - **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills
 - **Game development**: awesome-gamedev-agent-skills, opengame
@@ -234,7 +240,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Dev methodology**: superpowers
 - **Curated "awesome" lists**: awesome-claude-skills, awesome-claude-code, awesome-agent-skills, awesome-llm-apps, awesome-copilot, awesome-ai-agent-skills, awesome-ai-plugins
 - **Science / research**: scientific-agent-skills, clawbio, sciagent-skills, nature-paper-skills
-- **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red
+- **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red, raptor, cti-expert
 - **Skill infrastructure**: SkillCorpus, skillland-skills, vercel-skills-cli, skillmd, skillhone, context-mode, terminal-skills, skillshare, tinte, microsoft-apm
 - **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
@@ -244,11 +250,11 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Agent quality / configuration**: agnix, ratchet
 - **Agent / Harness tooling**: dsh-hub-cli, bitbucket-cli
 - **Agent framework / runtime**: fast-agent
-- **Marketplace**: daymade-claude-code-skills, claude-plugins-official, buildwithclaude
+- **Marketplace**: daymade-claude-code-skills, claude-plugins-official, buildwithclaude, tons-of-skills-marketplace
 - **Multi-domain skills**: claude-skills
 - **Office / Agent tooling**: genoffice, lark-cli-skills
 - **Agent evaluation / quality**: nvidia-skillevaluator, microsoft-waza, skill-up
-- **Agent security**: nvidia-skillspector, hol-guard, cisco-skill-scanner, clawsec, skillhawk, clawscan
+- **Agent security**: nvidia-skillspector, hol-guard, hol-guard-hashgraph, cisco-skill-scanner, clawsec, skillhawk, clawscan
 - **Skill optimization / training**: SkillOpt, skillhone
 - **.NET development**: dotnet-skills
 - **Power Platform development**: power-platform-skills
