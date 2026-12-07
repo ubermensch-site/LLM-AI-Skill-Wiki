@@ -1,31 +1,17 @@
-# jeffallan-claude-skills
+# Jeff Allan Claude Skills
 
-A production-oriented Claude Code plugin with 71 specialized skills and 13 workflow commands for full-stack engineering. It spans languages, frameworks, backend and frontend work, infrastructure, APIs, testing, DevOps, security, data/ML, and platform concerns, with a spec-driven workflow from discovery and ticket execution through review and completion.
+A production-oriented Claude Code plugin containing **72 specialized skills**, **13 workflow commands**, and a large reference library for full-stack development. The collection covers languages, frontend and backend frameworks, infrastructure, APIs, testing, DevOps, security, data/ML, and platform work, with spec-driven discovery, test-first ticket execution, review gates, and tracker integrations.
 
 ## Why it qualifies
 
-- Maintained by Jeff Allan, a principal full-stack and security engineering consultant.
-- Strong community traction, MIT licensing, published documentation, releases, and CI validation.
-- Substantive implementation with plugin metadata, reference files, agents, workflow tooling, tracker adapters, tests, and upgrade guidance rather than a prompt-only collection.
-
-## Highlights
-
-- 71 skills organized across 12 technical categories.
-- 13 workflow commands cover discovery, specs, ticket execution, review, completion, intake, and current-state checks.
-- Supports GitHub Issues, GitHub Projects, Jira, Linear, and text-ticket workflows.
-- Includes specialized agents for code reading, documentation, test writing, security probing, architecture, review, verification, and assumption checking.
-
-## Install
-
-Claude Code marketplace:
-
-```text
-/plugin marketplace add jeffallan/claude-skills
-/plugin install fullstack-dev-skills@fullstack-dev-skills
-```
-
-See the source README and documentation for the complete skill catalog, workflow setup, tracker configuration, and other supported installation paths.
+- **Strong community traction:** more than 12,000 GitHub stars and more than 1,200 forks at review time.
+- **Substantive implementation:** the repository includes a real Claude Code plugin, `SKILL.md` files, references, workflow commands, agents, tests, and CI rather than a prompt-only list.
+- **Clear maintenance signals:** versioned releases, installation and contribution documentation, active CI, and a named maintainer.
+- **Permissive license:** MIT licensed.
 
 ## Source
 
-[Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills)
+- Repository: [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills)
+- Documentation: [jeffallan.github.io/claude-skills](https://jeffallan.github.io/claude-skills)
+
+This entry is an index summary; the upstream repository is the source of truth for installation, compatibility, and current skill contents.
