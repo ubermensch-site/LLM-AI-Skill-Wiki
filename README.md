@@ -198,6 +198,9 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 175 | [jeffallan-claude-skills](jeffallan-claude-skills/) | Engineering / Full-Stack Development | 72 specialized Claude Code skills plus 13 workflow commands for full-stack development, spec-driven planning, test-first execution, review, and delivery. | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Named maintainer; MIT license; versioned plugin, CI, docs, tests, and more than 12k stars. |
 | 176 | [mengto-skills](mengto-skills/) | Design & UI/UX | Portable skills for web design, UI systems, 3D scenes, games, films, video, and visual implementation workflows across Codex, Claude, and Cursor. | [MengTo/Skills](https://github.com/MengTo/Skills) | Named designer with concrete open-source demos, MIT license, clear SKILL.md structure, and more than 9k stars. |
 | 177 | [ai-research-skills](ai-research-skills/) | Science / Research | 17 portable skills organized into an eight-stage research lifecycle with evidence-aware handoffs, provenance, and human approval gates. | [WenyuChiou/ai-research-skills](https://github.com/WenyuChiou/ai-research-skills) | MIT-licensed, extensively documented, paired with an executable runtime, and more than 700 stars. |
+| 178 | [robotics-agent-skills](robotics-agent-skills/) | Robotics | 27 skills for ROS 1/ROS 2, perception, testing, deployment, security, robot learning, simulation, and safe physical-robot workflows, plus the experimental `rah` policy harness. | [arpitg1304/robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) | Apache-2.0, CI-validated, documented evaluation caveats, replayable simulation evidence, and 450+ stars / 50+ forks when reviewed. |
+| 179 | [alpaca-skills](alpaca-skills/) | Official API / Product Skills | Alpaca's official Trading API and Broker API skills for backtesting, paper trading, market data, onboarding, funding, orders, reconciliation, and operational safeguards. | [alpacahq/alpaca-skills](https://github.com/alpacahq/alpaca-skills) | Official Alpaca repository; Apache-2.0, substantial documented catalog, CLI/MCP workflows, and explicit financial-risk disclosures. |
+| 180 | [harness-skills](harness-skills/) | Official API / Product Skills | Harness's official model-agnostic CI/CD skills for pipeline YAML, resource management, documentation discovery, debugging, governance, cost analysis, and reporting. | [harness/harness-skills](https://github.com/harness/harness-skills) | Official Harness repository with plugin metadata, tests, SBOMs, references, and 140+ stars / 30+ forks when reviewed. |
 
 ## How this wiki is organized
 
@@ -221,6 +224,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Translation / Documents**: translate-book
 - **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills
 - **Game development**: awesome-gamedev-agent-skills, opengame
+- **Robotics**: robotics-agent-skills
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
 - **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills
 - **Creative Direction**: antialgorithm
@@ -234,7 +238,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Official AMD / Agent Skills**: amd-skills
 - **Official Qt / C++ / QML**: qt-agent-skills
 - **Education / tutoring**: janestreet-agent-skills
-- **Official API / Product Skills**: venice-skills, databricks-agent-skills, adobe-skills, posit-skills, apify-agent-skills, vercel-agent-skills, aws-agent-toolkit-for-aws, mongodb-agent-skills
+- **Official API / Product Skills**: venice-skills, databricks-agent-skills, adobe-skills, posit-skills, apify-agent-skills, vercel-agent-skills, aws-agent-toolkit-for-aws, mongodb-agent-skills, alpaca-skills, harness-skills
 - **Cloud Operations / SRE**: aws-devops-agent-tools
 - **Mojo / ML infrastructure**: modular-skills
 - **Mobile / UI development**: compose-skill
