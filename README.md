@@ -201,6 +201,10 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 178 | [robotics-agent-skills](robotics-agent-skills/) | Robotics | 27 skills for ROS 1/ROS 2, perception, testing, deployment, security, robot learning, simulation, and safe physical-robot workflows, plus the experimental `rah` policy harness. | [arpitg1304/robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) | Apache-2.0, CI-validated, documented evaluation caveats, replayable simulation evidence, and 450+ stars / 50+ forks when reviewed. |
 | 179 | [alpaca-skills](alpaca-skills/) | Official API / Product Skills | Alpaca's official Trading API and Broker API skills for backtesting, paper trading, market data, onboarding, funding, orders, reconciliation, and operational safeguards. | [alpacahq/alpaca-skills](https://github.com/alpacahq/alpaca-skills) | Official Alpaca repository; Apache-2.0, substantial documented catalog, CLI/MCP workflows, and explicit financial-risk disclosures. |
 | 180 | [harness-skills](harness-skills/) | Official API / Product Skills | Harness's official model-agnostic CI/CD skills for pipeline YAML, resource management, documentation discovery, debugging, governance, cost analysis, and reporting. | [harness/harness-skills](https://github.com/harness/harness-skills) | Official Harness repository with plugin metadata, tests, SBOMs, references, and 140+ stars / 30+ forks when reviewed. |
+| 181 | [answer-me-with-html](answer-me-with-html/) | Documentation / Knowledge Management | Turns compact Markdown drafts into readable offline HTML explanations with computed diagrams, tables, timelines, decisions, and optional explainer videos. | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | MIT-licensed CLI with tests, snapshots, reproducible benchmarks, multi-agent installs, and 6k+ stars when reviewed. |
+| 182 | [antfu-skills](antfu-skills/) | Engineering workflow | Anthony Fu's opinionated engineering skills plus skills generated from official Vue, Nuxt, Vite, Vitest, UnoCSS, pnpm, and Pinia documentation. | [antfu/skills](https://github.com/antfu/skills) | Maintained by a recognized open-source author, with documented sources and broad Agent Skills compatibility. |
+| 183 | [hallmark](hallmark/) | Design & UI/UX | Together AI's design skill with 50 visual themes, task-specific page structure, accessibility gates, browser checks, redesign, and audit workflows. | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Substantive implementation with scripts, themes, screenshots, browser rendering checks, and strong community traction. |
+| 184 | [comet](comet/) | Agent runtime | Resumable workflow and Skill platform with Native and Classic flows, a TypeScript SDK, persistent state, recovery, distribution, and evaluation. | [rpamis/comet](https://github.com/rpamis/comet) | MIT-licensed CLI and SDK with dashboard, tests, docs, multi-agent support, and 3k+ stars when reviewed. |
 
 ## How this wiki is organized
 
@@ -215,18 +219,18 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 ## Categories at a glance
 
 - **Finance / Trading**: claude-trading-skills
-- **Documentation / Knowledge Management**: repo-docs-skills
+- **Documentation / Knowledge Management**: repo-docs-skills, answer-me-with-html
 - **SEO / GEO**: claude-seo, geo-seo-claude, seo, seo-skills
 - **Marketing**: marketingskills
 - **Product / UX engineering**: product-engineer-skills, product-engineering
 - **Career / Job Search**: career-ops
 - **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills, paper-fetch-skill
 - **Translation / Documents**: translate-book
-- **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills
+- **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills, antfu-skills
 - **Game development**: awesome-gamedev-agent-skills, opengame
 - **Robotics**: robotics-agent-skills
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
-- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills
+- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills, hallmark
 - **Creative Direction**: antialgorithm
 - **Graphics / Shaders**: shader-skills
 - **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing
@@ -251,7 +255,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Skill infrastructure**: SkillCorpus, skillland-skills, vercel-skills-cli, skillmd, skillhone, context-mode, terminal-skills, skillshare, tinte, microsoft-apm
 - **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
-- **Agent runtime**: forge
+- **Agent runtime**: forge, comet
 - **Agent harness / orchestration**: openrig, oh-my-agent
 - **Interactive Diagrams**: archify, visual-explainer, drawio-skill
 - **Agent quality / configuration**: agnix, ratchet
