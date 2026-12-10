@@ -205,6 +205,7 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 182 | [antfu-skills](antfu-skills/) | Engineering workflow | Anthony Fu's opinionated engineering skills plus skills generated from official Vue, Nuxt, Vite, Vitest, UnoCSS, pnpm, and Pinia documentation. | [antfu/skills](https://github.com/antfu/skills) | Maintained by a recognized open-source author, with documented sources and broad Agent Skills compatibility. |
 | 183 | [hallmark](hallmark/) | Design & UI/UX | Together AI's design skill with 50 visual themes, task-specific page structure, accessibility gates, browser checks, redesign, and audit workflows. | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Substantive implementation with scripts, themes, screenshots, browser rendering checks, and strong community traction. |
 | 184 | [comet](comet/) | Agent runtime | Resumable workflow and Skill platform with Native and Classic flows, a TypeScript SDK, persistent state, recovery, distribution, and evaluation. | [rpamis/comet](https://github.com/rpamis/comet) | MIT-licensed CLI and SDK with dashboard, tests, docs, multi-agent support, and 3k+ stars when reviewed. |
+| 185 | [impeccable](impeccable/) | Design & UI/UX | Design-quality skill suite with targeted visual commands, scored UX critique, technical audits, deterministic anti-slop checks, and browser-based iteration. | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0, maintained by Paul Bakaus, documented across major coding agents, and backed by a substantive CLI, detector, tests, CI, and strong community adoption. |
 
 ## How this wiki is organized
 
@@ -230,7 +231,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Game development**: awesome-gamedev-agent-skills, opengame
 - **Robotics**: robotics-agent-skills
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
-- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills, hallmark
+- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills, hallmark, impeccable
 - **Creative Direction**: antialgorithm
 - **Graphics / Shaders**: shader-skills
 - **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing
