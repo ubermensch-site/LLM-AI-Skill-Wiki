@@ -206,6 +206,9 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 183 | [hallmark](hallmark/) | Design & UI/UX | Together AI's design skill with 50 visual themes, task-specific page structure, accessibility gates, browser checks, redesign, and audit workflows. | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Substantive implementation with scripts, themes, screenshots, browser rendering checks, and strong community traction. |
 | 184 | [comet](comet/) | Agent runtime | Resumable workflow and Skill platform with Native and Classic flows, a TypeScript SDK, persistent state, recovery, distribution, and evaluation. | [rpamis/comet](https://github.com/rpamis/comet) | MIT-licensed CLI and SDK with dashboard, tests, docs, multi-agent support, and 3k+ stars when reviewed. |
 | 185 | [impeccable](impeccable/) | Design & UI/UX | Design-quality skill suite with targeted visual commands, scored UX critique, technical audits, deterministic anti-slop checks, and browser-based iteration. | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0, maintained by Paul Bakaus, documented across major coding agents, and backed by a substantive CLI, detector, tests, CI, and strong community adoption. |
+| 186 | [coco](coco/) | Engineering workflow | Portable workflow layer for Claude Code, Cursor, Codex, and other coding agents with 239 skills, 389 commands, 41 agents, and a routed 594-persona advisory board. | [coco-research/coco](https://github.com/coco-research/coco) | Apache-2.0 core with explicit separation of the proprietary bundle, documented CI/release process, 16 adapters, provenance and disclaimer docs, and 395+ stars when reviewed. |
+| 187 | [nexting](nexting/) | Agent harness / orchestration | Local skill and MCP scheduler for quota-aware delegation, file-scope pledges, clash detection, independent cross-model review, and phone approvals across coding agents. | [Nexting-ai/nexting](https://github.com/Nexting-ai/nexting) | MIT-licensed, no account required, open pledge/control specifications, compatibility docs, local-data boundary, and 2.4k+ stars when reviewed. |
+| 188 | [godotprompter](godotprompter/) | Game development | Godot 4.x skill suite with 59 domain skills and nine specialized agents covering architecture, gameplay, rendering, UI, multiplayer, XR, deployment, GDScript, and C#. | [jame581/GodotPrompter](https://github.com/jame581/GodotPrompter) | MIT-licensed named-maintainer project with automated validators, CI, release smoke coverage, version-pinned references, and 1k+ stars when reviewed. |
 
 ## How this wiki is organized
 
@@ -227,8 +230,8 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Career / Job Search**: career-ops
 - **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills, paper-fetch-skill
 - **Translation / Documents**: translate-book
-- **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills, antfu-skills
-- **Game development**: awesome-gamedev-agent-skills, opengame
+- **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills, antfu-skills, coco
+- **Game development**: awesome-gamedev-agent-skills, opengame, godotprompter
 - **Robotics**: robotics-agent-skills
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
 - **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills, hallmark, impeccable
@@ -257,7 +260,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
 - **Agent runtime**: forge, comet
-- **Agent harness / orchestration**: openrig, oh-my-agent
+- **Agent harness / orchestration**: openrig, oh-my-agent, nexting
 - **Interactive Diagrams**: archify, visual-explainer, drawio-skill
 - **Agent quality / configuration**: agnix, ratchet
 - **Agent / Harness tooling**: dsh-hub-cli, bitbucket-cli
