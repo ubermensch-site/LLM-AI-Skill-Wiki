@@ -209,6 +209,7 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 186 | [coco](coco/) | Engineering workflow | Portable workflow layer for Claude Code, Cursor, Codex, and other coding agents with 239 skills, 389 commands, 41 agents, and a routed 594-persona advisory board. | [coco-research/coco](https://github.com/coco-research/coco) | Apache-2.0 core with explicit separation of the proprietary bundle, documented CI/release process, 16 adapters, provenance and disclaimer docs, and 395+ stars when reviewed. |
 | 187 | [nexting](nexting/) | Agent harness / orchestration | Local skill and MCP scheduler for quota-aware delegation, file-scope pledges, clash detection, independent cross-model review, and phone approvals across coding agents. | [Nexting-ai/nexting](https://github.com/Nexting-ai/nexting) | MIT-licensed, no account required, open pledge/control specifications, compatibility docs, local-data boundary, and 2.4k+ stars when reviewed. |
 | 188 | [godotprompter](godotprompter/) | Game development | Godot 4.x skill suite with 59 domain skills and nine specialized agents covering architecture, gameplay, rendering, UI, multiplayer, XR, deployment, GDScript, and C#. | [jame581/GodotPrompter](https://github.com/jame581/GodotPrompter) | MIT-licensed named-maintainer project with automated validators, CI, release smoke coverage, version-pinned references, and 1k+ stars when reviewed. |
+| 189 | [gstack](gstack/) | Engineering workflow | Production-oriented skill suite for agent-written code: planning, review, browser QA, safe shell commands, and evidence-carrying PRs. | [garrytan/gstack](https://github.com/garrytan/gstack) | Named maintainer; MIT license; documented evals, tests, safety controls, and strong community traction (~140k stars). |
 
 ## How this wiki is organized
 
@@ -230,7 +231,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Career / Job Search**: career-ops
 - **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills, paper-fetch-skill
 - **Translation / Documents**: translate-book
-- **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills, antfu-skills, coco
+- **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills, antfu-skills, coco, gstack
 - **Game development**: awesome-gamedev-agent-skills, opengame, godotprompter
 - **Robotics**: robotics-agent-skills
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
