@@ -210,6 +210,9 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 187 | [nexting](nexting/) | Agent harness / orchestration | Local skill and MCP scheduler for quota-aware delegation, file-scope pledges, clash detection, independent cross-model review, and phone approvals across coding agents. | [Nexting-ai/nexting](https://github.com/Nexting-ai/nexting) | MIT-licensed, no account required, open pledge/control specifications, compatibility docs, local-data boundary, and 2.4k+ stars when reviewed. |
 | 188 | [godotprompter](godotprompter/) | Game development | Godot 4.x skill suite with 59 domain skills and nine specialized agents covering architecture, gameplay, rendering, UI, multiplayer, XR, deployment, GDScript, and C#. | [jame581/GodotPrompter](https://github.com/jame581/GodotPrompter) | MIT-licensed named-maintainer project with automated validators, CI, release smoke coverage, version-pinned references, and 1k+ stars when reviewed. |
 | 189 | [gstack](gstack/) | Engineering workflow | Production-oriented skill suite for agent-written code: planning, review, browser QA, safe shell commands, and evidence-carrying PRs. | [garrytan/gstack](https://github.com/garrytan/gstack) | Named maintainer; MIT license; documented evals, tests, safety controls, and strong community traction (~140k stars). |
+| 190 | [brooks-lint](brooks-lint/) | Agent Quality / Configuration | Seven Agent Skills for code review, architecture, technical debt, test quality, health dashboards, bounded repairs, and optional Lean 4 contract verification. | [hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) | MIT-licensed, release-backed, CI-tested, with deterministic reporting, explicit evidence limits, and 1.6k+ stars / 77+ forks when reviewed. |
+| 191 | [gpt-image2-skill](gpt-image2-skill/) | Image Generation / Creative Tools | Prompt gallery and two Agent Skills for GPT Image 2, 2.5, and 2.6, covering generation, editing, prompt extraction, animation, web assets, and a Python CLI. | [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT-licensed, bilingual, documented across multiple agent runtimes, with 171 gallery entries, tested model guides, and 6.3k+ stars / 500+ forks when reviewed. |
+| 192 | [easyeda-agent](easyeda-agent/) | Electronics / EDA | Open-source EasyEDA Pro automation layer for schematic and library authoring, PCB layout/routing, silk cleanup, DRC/DFM, manufacturing outputs, and audit logs. | [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) | MIT-licensed, extensively documented with typed actions, write-before/read-back checks, explicit capability limits, and 1.5k+ stars / 160+ forks when reviewed. |
 
 ## How this wiki is organized
 
@@ -238,6 +241,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills, hallmark, impeccable
 - **Creative Direction**: antialgorithm
 - **Graphics / Shaders**: shader-skills
+- **Image Generation / Creative Tools**: gpt-image2-skill
 - **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing
 - **Workspace architecture**: icm-architect
 - **Agent personas**: agency-agents
@@ -263,7 +267,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Agent runtime**: forge, comet
 - **Agent harness / orchestration**: openrig, oh-my-agent, nexting
 - **Interactive Diagrams**: archify, visual-explainer, drawio-skill
-- **Agent quality / configuration**: agnix, ratchet
+- **Agent quality / configuration**: agnix, ratchet, brooks-lint
 - **Agent / Harness tooling**: dsh-hub-cli, bitbucket-cli
 - **Agent framework / runtime**: fast-agent
 - **Marketplace**: daymade-claude-code-skills, claude-plugins-official, buildwithclaude, tons-of-skills-marketplace
@@ -275,5 +279,5 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **.NET development**: dotnet-skills
 - **Power Platform development**: power-platform-skills
 - **Sports / Live Data**: sports-skills
-- **Electronics / EDA**: kicad-happy
+- **Electronics / EDA**: kicad-happy, easyeda-agent
 
