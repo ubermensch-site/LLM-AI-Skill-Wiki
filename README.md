@@ -216,6 +216,8 @@ These were not forked, but were researched directly on GitHub and selected for b
 
 | 193 | [tencent-skillhone](tencent-skillhone/) | Skill Infrastructure / Optimization | Tencent's continual Agent Skill improvement harness that turns failures into evidence-backed, test-gated, reviewable repairs while preserving decision history. | [Tencent/SkillHone](https://github.com/Tencent/SkillHone) | Official Tencent repository; MIT-licensed, CI-backed, release-versioned, documented with a published EMNLP 2026 Industry Track paper, and 200+ stars / 19+ forks when reviewed. |
 | 194 | [mike-skills](mike-skills/) | Legal / Compliance | Open Legal Products' portable legal assistant and tabular-review skills following the Agent Skills `SKILL.md` specification, with drafting, review, and structured workflow collections. | [open-legal-products/mike-skills](https://github.com/open-legal-products/mike-skills) | MIT-licensed, schema-validated, provenance- and versioning-documented, with focused harness-neutral skills and 100+ stars / 40+ forks when reviewed. |
+| 195 | [lintlang](lintlang/) | Agent quality / configuration | Deterministic local linter for `AGENTS.md`, `CLAUDE.md`, `SKILL.md`, prompts, MCP/tool definitions, and schemas, with actionable findings and CI/SARIF integrations. | [hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang) | Hermes Labs project under Apache-2.0 with a real CLI, PyPI/package distribution, reproducible model-free scans, CI, integrations, examples, and 155+ stars. |
+| 196 | [humanities-writing-companion](humanities-writing-companion/) | Writing / Research | Bilingual long-form humanities writing skill with 12 modes for research questions, drafting, four-layer critique, adversarial review, revision, and AI-use disclosure. | [tizzy916/humanities-writing-companion](https://github.com/tizzy916/humanities-writing-companion) | Substantive open `SKILL.md` repository with DOI, references, scripts, explicit anti-fabrication boundaries, documented releases, and 531+ stars. |
 
 ## How this wiki is organized
 
@@ -246,7 +248,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Creative Direction**: antialgorithm
 - **Graphics / Shaders**: shader-skills
 - **Image Generation / Creative Tools**: gpt-image2-skill
-- **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing
+- **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing, humanities-writing-companion
 - **Workspace architecture**: icm-architect
 - **Agent personas**: agency-agents
 - **Official standard / spec**: anthropics-skills, microsoft-skills, hve-core
@@ -271,7 +273,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Agent runtime**: forge, comet
 - **Agent harness / orchestration**: openrig, oh-my-agent, nexting
 - **Interactive Diagrams**: archify, visual-explainer, drawio-skill
-- **Agent quality / configuration**: agnix, ratchet, brooks-lint
+- **Agent quality / configuration**: agnix, ratchet, brooks-lint, lintlang
 - **Agent / Harness tooling**: dsh-hub-cli, bitbucket-cli
 - **Agent framework / runtime**: fast-agent
 - **Marketplace**: daymade-claude-code-skills, claude-plugins-official, buildwithclaude, tons-of-skills-marketplace
