@@ -218,6 +218,9 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 194 | [mike-skills](mike-skills/) | Legal / Compliance | Open Legal Products' portable legal assistant and tabular-review skills following the Agent Skills `SKILL.md` specification, with drafting, review, and structured workflow collections. | [open-legal-products/mike-skills](https://github.com/open-legal-products/mike-skills) | MIT-licensed, schema-validated, provenance- and versioning-documented, with focused harness-neutral skills and 100+ stars / 40+ forks when reviewed. |
 | 195 | [lintlang](lintlang/) | Agent quality / configuration | Deterministic local linter for `AGENTS.md`, `CLAUDE.md`, `SKILL.md`, prompts, MCP/tool definitions, and schemas, with actionable findings and CI/SARIF integrations. | [hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang) | Hermes Labs project under Apache-2.0 with a real CLI, PyPI/package distribution, reproducible model-free scans, CI, integrations, examples, and 155+ stars. |
 | 196 | [humanities-writing-companion](humanities-writing-companion/) | Writing / Research | Bilingual long-form humanities writing skill with 12 modes for research questions, drafting, four-layer critique, adversarial review, revision, and AI-use disclosure. | [tizzy916/humanities-writing-companion](https://github.com/tizzy916/humanities-writing-companion) | Substantive open `SKILL.md` repository with DOI, references, scripts, explicit anti-fabrication boundaries, documented releases, and 531+ stars. |
+| 197 | [meta-quest-agentic-tools](meta-quest-agentic-tools/) | Official Meta / VR Agent Skills | Meta's official Agent Skills and tooling for Meta VR and Horizon OS: `metavr` CLI/MCP, Spatial SDK, Unity, Unreal, WebXR, performance, store, and XR testing workflows. | [meta-quest/agentic-tools](https://github.com/meta-quest/agentic-tools) | Official Meta Platforms repository; Apache-2.0, generated skill inventory, plugin manifests, and substantial product documentation. |
+| 198 | [claude-bughunter](claude-bughunter/) | Cybersecurity | Authorized bug-bounty and external red-team skill bundle with 87 skills, 17 commands, cited disclosure patterns, enterprise attack matrices, reporting, and evidence-hygiene workflows. | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Named maintainer, detailed auditable catalog, explicit authorization gates, multi-harness installers, and substantial MIT/CC BY 4.0 implementation. |
+| 199 | [p-accept](p-accept/) | Research / Peer Review | Blind, peer-anchored paper-positioning skill that compares drafts against accepted venue peers and produces PDF, Markdown, and JSON review reports with revision feedback. | [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) | MIT-licensed implementation with a technical report, venue catalog, blinding and protocol-compliance checks, and reproducible examples. |
 
 ## How this wiki is organized
 
@@ -238,7 +241,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Marketing**: marketingskills
 - **Product / UX engineering**: product-engineer-skills, product-engineering
 - **Career / Job Search**: career-ops
-- **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills, paper-fetch-skill
+- **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills, paper-fetch-skill, p-accept
 - **Translation / Documents**: translate-book
 - **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills, antfu-skills, coco, gstack
 - **Game development**: awesome-gamedev-agent-skills, opengame, godotprompter
@@ -252,6 +255,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Workspace architecture**: icm-architect
 - **Agent personas**: agency-agents
 - **Official standard / spec**: anthropics-skills, microsoft-skills, hve-core
+- **Official Meta / VR Agent Skills**: meta-quest-agentic-tools
 - **Official Google / Agent Skills**: google-skills
 - **Official NVIDIA / Agent Skills**: nvidia-skills
 - **Official AMD / Agent Skills**: amd-skills
@@ -266,7 +270,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Dev methodology**: superpowers
 - **Curated "awesome" lists**: awesome-claude-skills, awesome-claude-code, awesome-agent-skills, awesome-llm-apps, awesome-copilot, awesome-ai-agent-skills, awesome-ai-plugins
 - **Science / research**: scientific-agent-skills, clawbio, sciagent-skills, nature-paper-skills
-- **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red, raptor, cti-expert
+- **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red, raptor, cti-expert, claude-bughunter
 - **Skill infrastructure**: SkillCorpus, skillland-skills, vercel-skills-cli, skillmd, skillhone, tencent-skillhone, context-mode, terminal-skills, skillshare, tinte, microsoft-apm
 - **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
