@@ -221,6 +221,8 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 197 | [meta-quest-agentic-tools](meta-quest-agentic-tools/) | Official Meta / VR Agent Skills | Meta's official Agent Skills and tooling for Meta VR and Horizon OS: `metavr` CLI/MCP, Spatial SDK, Unity, Unreal, WebXR, performance, store, and XR testing workflows. | [meta-quest/agentic-tools](https://github.com/meta-quest/agentic-tools) | Official Meta Platforms repository; Apache-2.0, generated skill inventory, plugin manifests, and substantial product documentation. |
 | 198 | [claude-bughunter](claude-bughunter/) | Cybersecurity | Authorized bug-bounty and external red-team skill bundle with 87 skills, 17 commands, cited disclosure patterns, enterprise attack matrices, reporting, and evidence-hygiene workflows. | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Named maintainer, detailed auditable catalog, explicit authorization gates, multi-harness installers, and substantial MIT/CC BY 4.0 implementation. |
 | 199 | [p-accept](p-accept/) | Research / Peer Review | Blind, peer-anchored paper-positioning skill that compares drafts against accepted venue peers and produces PDF, Markdown, and JSON review reports with revision feedback. | [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) | MIT-licensed implementation with a technical report, venue catalog, blinding and protocol-compliance checks, and reproducible examples. |
+| 200 | [everyinfra-seo-skills](everyinfra-seo-skills/) | SEO / GEO | Global SEO/GEO workbench with 18 language-market portals, evidence-first audits, monitoring, technical and content workflows, and CI gates. | [everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) | Apache-2.0, maintained by EveryInfra, Python-stdlib-only runtime, documented 2,000+ tests, active releases, and 1.6k+ stars when reviewed. |
+| 201 | [makerskills](makerskills/) | Personal Operations / Productivity | 26 portable skills for decisions, research, second-brain workflows, content rotation, project operations, finance cadence, delegation, and skill authoring. | [coreyhaines31/makerskills](https://github.com/coreyhaines31/makerskills) | MIT-licensed, maintained by Corey Haines, versioned and documented with explicit composition/configuration boundaries, and 990+ stars when reviewed. |
 
 ## How this wiki is organized
 
@@ -237,10 +239,11 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Finance / Trading**: claude-trading-skills
 - **Legal / Compliance**: mike-skills
 - **Documentation / Knowledge Management**: repo-docs-skills, answer-me-with-html
-- **SEO / GEO**: claude-seo, geo-seo-claude, seo, seo-skills
+- **SEO / GEO**: claude-seo, geo-seo-claude, seo, seo-skills, everyinfra-seo-skills
 - **Marketing**: marketingskills
 - **Product / UX engineering**: product-engineer-skills, product-engineering
 - **Career / Job Search**: career-ops
+- **Personal Operations / Productivity**: makerskills
 - **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills, paper-fetch-skill, p-accept
 - **Translation / Documents**: translate-book
 - **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills, antfu-skills, coco, gstack
