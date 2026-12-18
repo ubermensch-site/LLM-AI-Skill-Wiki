@@ -224,6 +224,12 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 200 | [everyinfra-seo-skills](everyinfra-seo-skills/) | SEO / GEO | Global SEO/GEO workbench with 18 language-market portals, evidence-first audits, monitoring, technical and content workflows, and CI gates. | [everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) | Apache-2.0, maintained by EveryInfra, Python-stdlib-only runtime, documented 2,000+ tests, active releases, and 1.6k+ stars when reviewed. |
 | 201 | [makerskills](makerskills/) | Personal Operations / Productivity | 26 portable skills for decisions, research, second-brain workflows, content rotation, project operations, finance cadence, delegation, and skill authoring. | [coreyhaines31/makerskills](https://github.com/coreyhaines31/makerskills) | MIT-licensed, maintained by Corey Haines, versioned and documented with explicit composition/configuration boundaries, and 990+ stars when reviewed. |
 
+
+| 202 | [agentic-qe](agentic-qe/) | Quality Engineering / Testing | Quality-engineering toolkit for coding agents: test generation, coverage-gap analysis, flaky-test investigation, security and resilience checks, and evidence-based release assessment. | [proffesor-for-testing/agentic-qe](https://github.com/proffesor-for-testing/agentic-qe) | MIT-licensed npm package with packaged skills, multi-client setup, documentation, tests, and explicit evidence limits; 500+ stars / 100+ forks when reviewed. |
+| 203 | [bambu-studio-ai](bambu-studio-ai/) | 3D Printing / Maker | Community Agent Skill for model search, parametric CAD, AI 3D generation, printability checks, multi-color preparation, previews, and read-only printer monitoring. | [heyixuan2/bambu-studio-ai](https://github.com/heyixuan2/bambu-studio-ai) | MIT-licensed, CI-backed, featured by Bambu Lab's 2026 Skill Showcase, explicit user-controlled print safety, and 300+ stars when reviewed. |
+| 204 | [ecommerce-visual-copywriting-skill](ecommerce-visual-copywriting-skill/) | E-commerce / Product Marketing | Evidence-aware product-image copy, detail-page storyboards, design execution cards, localization, image prompts, and marketplace compliance workflows. | [feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | MIT-licensed bilingual skill with references, examples, scripts, tests, CI, and advertising-compliance gates; 1,800+ stars / 200+ forks when reviewed. |
+| 205 | [skillnote](skillnote/) | Skill Infrastructure | Self-hosted registry for `SKILL.md` libraries with per-project collections, versioning, GitHub import, agent-native sync, and usage feedback. | [luna-prompts/skillnote](https://github.com/luna-prompts/skillnote) | MIT-licensed npm/Docker project with documented Claude Code and OpenClaw integrations, security boundaries, and 100+ stars when reviewed. |
+
 ## How this wiki is organized
 
 Each skill has its own folder containing a `README.md` with:
@@ -274,6 +280,9 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Curated "awesome" lists**: awesome-claude-skills, awesome-claude-code, awesome-agent-skills, awesome-llm-apps, awesome-copilot, awesome-ai-agent-skills, awesome-ai-plugins
 - **Science / research**: scientific-agent-skills, clawbio, sciagent-skills, nature-paper-skills
 - **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red, raptor, cti-expert, claude-bughunter
+- **Quality Engineering / Testing**: agentic-qe
+- **3D Printing / Maker**: bambu-studio-ai
+- **E-commerce / Product Marketing**: ecommerce-visual-copywriting-skill
 - **Skill infrastructure**: SkillCorpus, skillland-skills, vercel-skills-cli, skillmd, skillhone, tencent-skillhone, context-mode, terminal-skills, skillshare, tinte, microsoft-apm
 - **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
