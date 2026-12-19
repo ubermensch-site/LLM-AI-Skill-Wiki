@@ -229,6 +229,8 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 203 | [bambu-studio-ai](bambu-studio-ai/) | 3D Printing / Maker | Community Agent Skill for model search, parametric CAD, AI 3D generation, printability checks, multi-color preparation, previews, and read-only printer monitoring. | [heyixuan2/bambu-studio-ai](https://github.com/heyixuan2/bambu-studio-ai) | MIT-licensed, CI-backed, featured by Bambu Lab's 2026 Skill Showcase, explicit user-controlled print safety, and 300+ stars when reviewed. |
 | 204 | [ecommerce-visual-copywriting-skill](ecommerce-visual-copywriting-skill/) | E-commerce / Product Marketing | Evidence-aware product-image copy, detail-page storyboards, design execution cards, localization, image prompts, and marketplace compliance workflows. | [feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | MIT-licensed bilingual skill with references, examples, scripts, tests, CI, and advertising-compliance gates; 1,800+ stars / 200+ forks when reviewed. |
 | 205 | [skillnote](skillnote/) | Skill Infrastructure | Self-hosted registry for `SKILL.md` libraries with per-project collections, versioning, GitHub import, agent-native sync, and usage feedback. | [luna-prompts/skillnote](https://github.com/luna-prompts/skillnote) | MIT-licensed npm/Docker project with documented Claude Code and OpenClaw integrations, security boundaries, and 100+ stars when reviewed. |
+| 206 | [ecc](ecc/) | Engineering workflow | Multi-harness engineering system with 329 skills, 72 specialized agents, hooks, memory, continuous learning, and AgentShield security scanning. | [affaan-m/ECC](https://github.com/affaan-m/ECC) | Substantive, actively maintained open repository with extensive docs, tests, security guidance, native plugins, and more than 300k stars / 47k forks when reviewed. |
+| 207 | [pdd-kit](pdd-kit/) | Formal verification / Software correctness | Proof-driven development skills and tools that help agents clarify behavior, write specifications, generate proofs, test assumptions, and wire verification into CI across Lean, Rust, TypeScript, C, and C#. | [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit) | Official Microsoft Research and GitHub Next research prototype, MIT-licensed, multi-agent, documented with explicit limitations and third-party notices. |
 
 ## How this wiki is organized
 
@@ -301,5 +303,6 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **.NET development**: dotnet-skills
 - **Power Platform development**: power-platform-skills
 - **Sports / Live Data**: sports-skills
+- **Formal verification / Software correctness**: pdd-kit
 - **Electronics / EDA**: kicad-happy, easyeda-agent
 
