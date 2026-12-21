@@ -236,6 +236,8 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 208 | [claude-osint](claude-osint/) | Cybersecurity | Eight portable Claude skills for authorized external recon: methodology, asset discovery, identity/SSO, cloud/SaaS exposure, secret hunting, monitoring, risk quantification, and reporting. | [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) | MIT-licensed code plus CC BY 4.0 content, explicit scope boundaries, docs/examples/tests, and 3,300+ stars / 590+ forks when reviewed. |
 | 209 | [humanizer](humanizer/) | Writing | Agent skill that rewrites AI-sounding English prose using 26 documented patterns, preserving facts and adapting to a supplied writing sample. | [blader/humanizer](https://github.com/blader/humanizer) | MIT-licensed, clearly documented, multi-agent install paths, evidence/limitations section, and 82,000+ stars / 6,500+ forks when reviewed. |
 | 210 | [book-to-skill](book-to-skill/) | Skill infrastructure | Converts books and document collections into structured, on-demand Agent Skills with chapter files, glossary, patterns, cheatsheet, and optional MCP Search & Read. | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | MIT-licensed, documented 1,247-test suite, security/fidelity validators, explicit copyright boundaries, and 40,000+ stars / 4,300+ forks when reviewed. |
+| 211 | [dsh-reverse-skill](dsh-reverse-skill/) | Cybersecurity / Reverse Engineering | DeepSeek Harness plugin packaging 88 `SKILL.md` workflows for authorized reverse engineering, penetration testing, CTF, and security research, with a recursive loader, compatibility checks, and disclosure. | [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) | MIT-licensed adapter of the popular `zhaoxuya520/reverse-skill`; includes reproducible GitHub-tag installs, self-tests, compatibility gates, and an explicit dual-use authorization boundary. |
+| 212 | [live2d-forge](live2d-forge/) | 2D Animation / Live2D | Turns a single character illustration into a playable WebGPU Live2D avatar with blueprint-driven layer decomposition, six Pion CLI commands, seven verification checks, and blind visual review. | [pengx17/live2d-forge](https://github.com/pengx17/live2d-forge) | MIT-licensed, substantive Pion/WebGPU implementation with pinned toolchains, automated tests, architecture gates, and an executable showcase. |
 
 ## How this wiki is organized
 
@@ -286,12 +288,13 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Dev methodology**: superpowers
 - **Curated "awesome" lists**: awesome-claude-skills, awesome-claude-code, awesome-agent-skills, awesome-llm-apps, awesome-copilot, awesome-ai-agent-skills, awesome-ai-plugins
 - **Science / research**: scientific-agent-skills, clawbio, sciagent-skills, nature-paper-skills
-- **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red, raptor, cti-expert, claude-bughunter
+- **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red, raptor, cti-expert, claude-bughunter, dsh-reverse-skill
 - **Quality Engineering / Testing**: agentic-qe
 - **3D Printing / Maker**: bambu-studio-ai
 - **E-commerce / Product Marketing**: ecommerce-visual-copywriting-skill
 - **Skill infrastructure**: SkillCorpus, skillland-skills, vercel-skills-cli, skillmd, skillhone, tencent-skillhone, context-mode, terminal-skills, skillshare, tinte, microsoft-apm
 - **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
+- **2D Animation / Live2D**: live2d-forge
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
 - **Agent runtime**: forge, comet
 - **Agent harness / orchestration**: openrig, oh-my-agent, nexting
