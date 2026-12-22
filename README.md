@@ -238,6 +238,10 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 210 | [book-to-skill](book-to-skill/) | Skill infrastructure | Converts books and document collections into structured, on-demand Agent Skills with chapter files, glossary, patterns, cheatsheet, and optional MCP Search & Read. | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | MIT-licensed, documented 1,247-test suite, security/fidelity validators, explicit copyright boundaries, and 40,000+ stars / 4,300+ forks when reviewed. |
 | 211 | [dsh-reverse-skill](dsh-reverse-skill/) | Cybersecurity / Reverse Engineering | DeepSeek Harness plugin packaging 88 `SKILL.md` workflows for authorized reverse engineering, penetration testing, CTF, and security research, with a recursive loader, compatibility checks, and disclosure. | [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) | MIT-licensed adapter of the popular `zhaoxuya520/reverse-skill`; includes reproducible GitHub-tag installs, self-tests, compatibility gates, and an explicit dual-use authorization boundary. |
 | 212 | [live2d-forge](live2d-forge/) | 2D Animation / Live2D | Turns a single character illustration into a playable WebGPU Live2D avatar with blueprint-driven layer decomposition, six Pion CLI commands, seven verification checks, and blind visual review. | [pengx17/live2d-forge](https://github.com/pengx17/live2d-forge) | MIT-licensed, substantive Pion/WebGPU implementation with pinned toolchains, automated tests, architecture gates, and an executable showcase. |
+| 213 | [agentskills-spec](agentskills-spec/) | Official standard / spec | Open Agent Skills specification for portable `SKILL.md` packages, progressive disclosure, metadata, optional resources, and cross-agent compatibility. | [agentskills/agentskills](https://github.com/agentskills/agentskills) | Open standard originally developed by Anthropic; Apache-2.0 code, CC-BY-4.0 documentation, and a dedicated specification site. |
+| 214 | [remotion-skills](remotion-skills/) | Video / Motion | Official Remotion skills for creating, animating, inspecting, captioning, mapping, and rendering programmatic videos across compatible coding agents. | [remotion-dev/skills](https://github.com/remotion-dev/skills) | Maintained by the Remotion project; generated from its monorepo and backed by product documentation and named workflow skills. |
+| 215 | [pm-skills](pm-skills/) | Product Management | 72 product-management skills and chained workflows for discovery, strategy, research, execution, analytics, growth, GTM, and AI-assisted shipping. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | MIT-licensed and test-backed collection maintained by product practitioner Paweł Huryn, with documented plugins, methods, and cross-agent skill folders. |
+| 216 | [emil-skills](emil-skills/) | Design & UI/UX | Practical UI and animation skills for motion design, gestures, UI research, performance, layout resilience, visual review, and learning durable design rules. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Authored by Emil Kowalski with documented Vercel/Linear experience, a substantial enumerated skill catalog, and open skills/Claude installation paths. |
 
 ## How this wiki is organized
 
@@ -257,6 +261,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **SEO / GEO**: claude-seo, geo-seo-claude, seo, seo-skills, everyinfra-seo-skills
 - **Marketing**: marketingskills
 - **Product / UX engineering**: product-engineer-skills, product-engineering
+- **Product Management**: pm-skills
 - **Career / Job Search**: career-ops
 - **Personal Operations / Productivity**: makerskills
 - **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills, paper-fetch-skill, p-accept
@@ -265,14 +270,14 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Game development**: awesome-gamedev-agent-skills, opengame, godotprompter
 - **Robotics**: robotics-agent-skills
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
-- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills, hallmark, impeccable
+- **Design & UI/UX**: huashu-design, taste-skill, ui-ux-pro-max-skill, ux-ui-agent-skills, styleseed, oil-ui, unslop, unslop-anything, baoyu-design, oh-my-design, awesome-design-skills, interface-skills, mengto-skills, claude-code-frontend-design-toolkit, kubai-icons, stitch-skills, hallmark, impeccable, emil-skills
 - **Creative Direction**: antialgorithm
 - **Graphics / Shaders**: shader-skills
 - **Image Generation / Creative Tools**: gpt-image2-skill
 - **Writing**: no-ai-slop, oh-story-claudecode, avoid-ai-writing, humanities-writing-companion
 - **Workspace architecture**: icm-architect
 - **Agent personas**: agency-agents
-- **Official standard / spec**: anthropics-skills, microsoft-skills, hve-core
+- **Official standard / spec**: anthropics-skills, agentskills-spec, microsoft-skills, hve-core
 - **Official Meta / VR Agent Skills**: meta-quest-agentic-tools
 - **Official Google / Agent Skills**: google-skills
 - **Official NVIDIA / Agent Skills**: nvidia-skills
@@ -293,7 +298,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **3D Printing / Maker**: bambu-studio-ai
 - **E-commerce / Product Marketing**: ecommerce-visual-copywriting-skill
 - **Skill infrastructure**: SkillCorpus, skillland-skills, vercel-skills-cli, skillmd, skillhone, tencent-skillhone, context-mode, terminal-skills, skillshare, tinte, microsoft-apm
-- **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab
+- **Video / Motion**: code-animation-prompts, video-recap-skills, openmontage, ffmpeg-skill, video-director, motlab, remotion-skills
 - **2D Animation / Live2D**: live2d-forge
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
 - **Agent runtime**: forge, comet
