@@ -243,6 +243,8 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 215 | [pm-skills](pm-skills/) | Product Management | 72 product-management skills and chained workflows for discovery, strategy, research, execution, analytics, growth, GTM, and AI-assisted shipping. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | MIT-licensed and test-backed collection maintained by product practitioner Paweł Huryn, with documented plugins, methods, and cross-agent skill folders. |
 | 216 | [emil-skills](emil-skills/) | Design & UI/UX | Practical UI and animation skills for motion design, gestures, UI research, performance, layout resilience, visual review, and learning durable design rules. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Authored by Emil Kowalski with documented Vercel/Linear experience, a substantial enumerated skill catalog, and open skills/Claude installation paths. |
 | 217 | [linkedin-skills](linkedin-skills/) | Marketing | 12 Claude Code and Codex skills for LinkedIn posts, comments, replies, audits, humanization, planning, engagement, profile optimization, and founder content with approval-first publishing workflows. | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT-licensed, release-backed collection with detailed cross-agent docs, self-tests/evals, explicit approval gates, and 6.7k+ stars / 1k+ forks when reviewed. |
+| 218 | [agent-skills.md](agent-skills.md/) | Curated Skill Directory | Directory and explorer for `SKILL.md` repositories, authors, collections, versions, install commands, and agent-readable API/Markdown pages. | [futantan/agent-skills.md](https://github.com/futantan/agent-skills.md) | Active TypeScript/Next.js application with public API/docs, tests, 413 stars, and 58 forks when reviewed. |
+| 219 | [routeros-skills](routeros-skills/) | Networking / RouterOS | 20+ RouterOS 7.x skills covering CLI, REST, scripting, firewalling, containers, CHR/QEMU, diagnostics, and lab automation. | [tikoci/routeros-skills](https://github.com/tikoci/routeros-skills) | MIT-licensed, CI-validated collection with repository tooling, safety scope, 103 stars, and 25 forks when reviewed. |
 
 ## How this wiki is organized
 
@@ -293,6 +295,8 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Scientific modeling**: mathodology
 - **Dev methodology**: superpowers
 - **Curated "awesome" lists**: awesome-claude-skills, awesome-claude-code, awesome-agent-skills, awesome-llm-apps, awesome-copilot, awesome-ai-agent-skills, awesome-ai-plugins
+- **Curated Skill Directories**: agent-skills.md
+- **Networking / RouterOS**: routeros-skills
 - **Science / research**: scientific-agent-skills, clawbio, sciagent-skills, nature-paper-skills
 - **Cybersecurity**: cybersecurity-skills, cloudflare-security-audit-skill, claude-red, raptor, cti-expert, claude-bughunter, dsh-reverse-skill
 - **Quality Engineering / Testing**: agentic-qe
