@@ -247,6 +247,9 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 219 | [routeros-skills](routeros-skills/) | Networking / RouterOS | 20+ RouterOS 7.x skills covering CLI, REST, scripting, firewalling, containers, CHR/QEMU, diagnostics, and lab automation. | [tikoci/routeros-skills](https://github.com/tikoci/routeros-skills) | MIT-licensed, CI-validated collection with repository tooling, safety scope, 103 stars, and 25 forks when reviewed. |
 | 220 | [shuohao-skills](shuohao-skills/) | Short Drama / Motion Comics | Seven agent-agnostic skills for AI short-drama production, covering adaptation outlines, character and art bibles, reference images, screenplays, staging, and storyboards with validated handoffs. | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | Apache-2.0, substantial Node.js tooling with deterministic self-tests and quality gates, plus 7.9k+ stars / 1.1k+ forks when reviewed. |
 | 221 | [sno-agent-skills](sno-agent-skills/) | Engineering workflow | Cross-agent skills for peer review, testing, simplification, delegation, handoff, reporting, agent communication, and approved self-improvement workflows. | [sno-ai/agent-skills](https://github.com/sno-ai/agent-skills) | Apache-2.0 collection with release validation, per-skill requirements, self-tests, multi-harness support, and 887+ stars / 660+ forks when reviewed. |
+| 222 | [medsci-skills](medsci-skills/) | Medical Research | 54 skills for the medical-research lifecycle: literature, study design, statistics, manuscript writing, reporting-guideline audits, reference verification, and journal submission. | [Aperivue/medsci-skills](https://github.com/Aperivue/medsci-skills) | Maintained by a physician-researcher at Asan Medical Center; MIT-licensed, CI-validated, release-backed, with public-data demos, Zenodo metadata, and an arXiv design paper. |
+| 223 | [visualize](visualize/) | Education / Interactive Visualization | Builds offline interactive 3D cutaways and tactile diagrams with guided explanations, live controls, browser checks, and source evidence. | [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | MIT-licensed, CI-backed, actively released project with 3k+ stars / 300+ forks, reproducible checks, evidence tracking, and explicit review limits. |
+| 224 | [marketing-engineering-skills](marketing-engineering-skills/) | Marketing | 54 Claude-compatible skills for paid ads, SEO, AI visibility, content, creative, landing pages, analytics, and creator workflows with fixed input/output contracts. | [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | Maintained by Ryze AI; MIT-licensed, 10k+ stars / 600+ forks, with reconciliation checks, written thresholds, read-only analysis boundaries, and export-based operation. |
 
 ## How this wiki is organized
 
@@ -264,7 +267,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Legal / Compliance**: mike-skills
 - **Documentation / Knowledge Management**: repo-docs-skills, answer-me-with-html
 - **SEO / GEO**: claude-seo, geo-seo-claude, seo, seo-skills, everyinfra-seo-skills
-- **Marketing**: marketingskills, linkedin-skills
+- **Marketing**: marketingskills, linkedin-skills, marketing-engineering-skills
 - **Product / UX engineering**: product-engineer-skills, product-engineering
 - **Product Management**: pm-skills
 - **Career / Job Search**: career-ops
@@ -290,6 +293,8 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Official AMD / Agent Skills**: amd-skills
 - **Official Qt / C++ / QML**: qt-agent-skills
 - **Education / tutoring**: janestreet-agent-skills
+- **Medical Research**: medsci-skills
+- **Education / Interactive Visualization**: visualize
 - **Official API / Product Skills**: venice-skills, databricks-agent-skills, adobe-skills, posit-skills, apify-agent-skills, vercel-agent-skills, aws-agent-toolkit-for-aws, mongodb-agent-skills, alpaca-skills, harness-skills
 - **Cloud Operations / SRE**: aws-devops-agent-tools
 - **Mojo / ML infrastructure**: modular-skills
