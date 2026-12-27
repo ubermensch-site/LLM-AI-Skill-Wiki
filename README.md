@@ -250,6 +250,8 @@ These were not forked, but were researched directly on GitHub and selected for b
 | 222 | [medsci-skills](medsci-skills/) | Medical Research | 54 skills for the medical-research lifecycle: literature, study design, statistics, manuscript writing, reporting-guideline audits, reference verification, and journal submission. | [Aperivue/medsci-skills](https://github.com/Aperivue/medsci-skills) | Maintained by a physician-researcher at Asan Medical Center; MIT-licensed, CI-validated, release-backed, with public-data demos, Zenodo metadata, and an arXiv design paper. |
 | 223 | [visualize](visualize/) | Education / Interactive Visualization | Builds offline interactive 3D cutaways and tactile diagrams with guided explanations, live controls, browser checks, and source evidence. | [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | MIT-licensed, CI-backed, actively released project with 3k+ stars / 300+ forks, reproducible checks, evidence tracking, and explicit review limits. |
 | 224 | [marketing-engineering-skills](marketing-engineering-skills/) | Marketing | 54 Claude-compatible skills for paid ads, SEO, AI visibility, content, creative, landing pages, analytics, and creator workflows with fixed input/output contracts. | [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | Maintained by Ryze AI; MIT-licensed, 10k+ stars / 600+ forks, with reconciliation checks, written thresholds, read-only analysis boundaries, and export-based operation. |
+| 225 | [deer-flow](deer-flow/) | Agent Harness / Orchestration | ByteDance's open-source super-agent harness with sub-agents, memory, sandboxes, MCP, and a maintained public catalog of extensible skills. | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Official ByteDance project; MIT-licensed, extensively documented, security guidance included, and 86k+ stars / 12k+ forks when reviewed. |
+| 226 | [planning-with-files](planning-with-files/) | Engineering workflow | File-backed planning skill that preserves goals, corrections, findings, progress, and verification evidence across context resets, crashes, and agent handoffs. | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | MIT-licensed, actively released, documented across 60+ agents, and 28k+ stars / 2.3k+ forks when reviewed. |
 
 ## How this wiki is organized
 
@@ -275,7 +277,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **Research**: last30days-skill, research-toolkit, ai-research-skills, paper-search-pro, deeppapernote, auto-empirical-research-skills, academic-research-skills, academic-writing-skills, paper-fetch-skill, p-accept
 - **Translation / Documents**: translate-book
 - **Short Drama / Motion Comics**: drama-skills, shuohao-skills
-- **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills, antfu-skills, coco, gstack, sno-agent-skills
+- **Engineering workflow**: agent-skills, everything-claude-code, agents-marketplace, skills-real-engineers, orchestkit, autoresearch, openclaw-agent-skills, dzhng-skills, rstack, jeffallan-claude-skills, antfu-skills, coco, gstack, sno-agent-skills, planning-with-files
 - **Game development**: awesome-gamedev-agent-skills, opengame, godotprompter
 - **Robotics**: robotics-agent-skills
 - **Coding style / guidelines**: andrej-karpathy-skills, caveman, ponytail
@@ -315,7 +317,7 @@ This repo is a personal reference wiki curated from forked repos and vetted GitH
 - **2D Animation / Live2D**: live2d-forge
 - **Visual iteration / 3D**: dream-loop, scenario-agent-skills
 - **Agent runtime**: forge, comet
-- **Agent harness / orchestration**: openrig, oh-my-agent, nexting
+- **Agent harness / orchestration**: openrig, oh-my-agent, nexting, deer-flow
 - **Interactive Diagrams**: archify, visual-explainer, drawio-skill
 - **Agent quality / configuration**: agnix, ratchet, brooks-lint, lintlang
 - **Agent / Harness tooling**: dsh-hub-cli, bitbucket-cli
